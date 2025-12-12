@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-experimental
+langchain-openai
+langchain-neo4j
+langchain-huggingface
+neo4j
+python-dotenv
+tiktoken
+# For HuggingFace embeddings
+sentence-transformers
+# For OpenRouter compatibility
+openai
+langchain-ollama
